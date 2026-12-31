@@ -1,147 +1,271 @@
-# BisnisKu Privacy Policy and Terms of Use
-
-Effective date: 31 December 2026
-
-Developer: **Kautsar Yusuf**
-
-Contact: **kautsarbb11@gmail.com**
-
-This page explains how the **BisnisKu** app (the "App") handles your data, and the terms for using the App. BisnisKu is a point of sale, stock and bookkeeping app for small businesses. By using the App, you agree to the terms on this page.
-
-## 1. Short summary
-
-- Your business data is stored **on your own phone or tablet**. The developer runs no server and does **not receive, see or sell** your business data.
-- Business data is sent over the internet only if you turn on **2-phone sync**. It goes to **your own Google Drive** (section 4).
-- The barcode reader uses **Google ML Kit**, which sends technical data to Google. That data does not contain camera images, barcode contents or your business data (section 5).
-- **BisnisKu Pro** purchases are processed by **Google Play**. The developer does not receive your card or bank details (section 6).
-- The App shows no ads and uses no ad tracking services.
-- The App works without an account. A Google account is needed only for 2-phone sync and Google Play purchases.
-- Because the data is on your device, **backing it up is your responsibility** (sections 8 and 12).
-
-## 2. Data you store in the App
-
-You enter the following data yourself, and it is stored on your device:
-
-| Type of data | Examples |
-|---|---|
-| Business profile | Shop name, address, phone number, logo, receipt footer |
-| Products and stock | Product name, code/barcode, prices, unit, variants, batches, expiry dates, product photos, stock history, stock counts |
-| Customers | Name, phone number, address, notes, credit limit |
-| Suppliers | Name, contact name, phone number, email, address, notes |
-| Transactions | Sales, payments, returns, receivables, payables, invoices, expenses, cash register sessions |
-| Attachments | Photos or PDFs of payable payments and expenses |
-| Settings | Bluetooth printer, tax, language, country, theme, opening cash, reminders |
-| Security | PIN and recovery code, stored as a *hash* (a one-way code), not the original value |
-| Change history | Important actions such as deletions, returns and closing the register |
-
-If you record data about customers, suppliers or employees, **you as the business owner decide** what is recorded and why. You are responsible for having a lawful basis to record it and for using it in line with applicable law, including personal data protection rules.
-
-## 3. Device permissions
-
-| Permission | Purpose | When it is used |
-|---|---|---|
-| Camera | Taking photos of products, logos and receipts, and scanning barcodes and the phone pairing QR code | When you tap a camera or scan button. Optional |
-| Internet and network state | 2-phone sync, and technical data sent by ML Kit | Sync runs only after you turn it on |
-| Bluetooth / Nearby devices | Connecting to a paired receipt printer. The App does not use your location | When you choose or use a printer |
-| Notifications | Reminders for receivables and payables that are due | Android 13 and later ask for consent. Can be turned off |
-| Run at startup and in the background | Rescheduling reminders, and sending queued sync data if 2-phone sync is on | Automatic |
-| Google Play billing | Buying and restoring BisnisKu Pro | When checking the plan, buying or restoring a purchase |
-
-Photos and files are chosen through the Android picker, so the App opens only the files you select.
-
-## 4. 2-phone sync (optional, through your Google Drive)
-
-This feature is **off** until you turn it on and sign in with a Google account. When it is on:
-
-- **Data sent:** the product list (name, code, selling price, cost price, stock, batches and product notes), sales (items, prices, totals, payment method, notes and the **customer name** if you enter one), shop name, phone name, and random IDs for the phone and shop.
-- **Not sent:** photos, customer phone numbers and addresses, supplier data, payables, expenses and the PIN.
-- **Destination:** a folder in **your own Google Drive**. The developer has no access to that folder.
-- **Google Drive permission:** the App requests only `drive.file`, which gives access to files created by BisnisKu itself. The App cannot open your other Drive files.
-- **The email of the Google account** is read to show it on the Sync screen and is stored only on your phone.
-- **Security:** data is sent over an encrypted connection (HTTPS). You can add a **shop password** so the file contents are encrypted too. The developer cannot recover this password.
-- **Stopping:** turn it off in *Settings > 2-phone sync*, delete the BisnisKu folder in Google Drive, and remove access in your [Google account settings](https://myaccount.google.com/connections).
-
-Data from Google Drive is used only to run 2-phone sync. It is not used for ads, not sold and not given to others. The use of information received from Google APIs adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Storage in Google Drive is also subject to the [Google Privacy Policy](https://policies.google.com/privacy).
-
-## 5. Barcode scanner (Google ML Kit)
-
-Camera images are processed **on the device** to read barcodes. The scanner does not store the images or barcode contents, and they are not sent to the developer or to Google.
-
-Google ML Kit may send **technical data** to Google for diagnostics and usage statistics: device information (such as brand, model and Android version), app information (package name and version), a per-installation ID, performance metrics, configuration, event types and error codes. This data is sent over an encrypted connection, and the developer does not receive it from the App. Google explains this on its [ML Kit page](https://developers.google.com/ml-kit/android-data-disclosure).
-
-## 6. BisnisKu Pro purchases (Google Play)
-
-BisnisKu is free for your **first 100 sales transactions** (a lifetime total, not per day). **BisnisKu Pro** unlocks unlimited transactions:
-
-- **Monthly:** a subscription that renews automatically every month until cancelled. Cancel in *Google Play > Payments & subscriptions > Subscriptions*. Pro stays active until the end of the paid period.
-- **Lifetime:** a one-time payment with no renewal, for the Google account used to buy it.
-
-Terms:
-
-- The price that applies is the price shown by Google Play when you buy. Prices for later purchases may change. Price changes for an active subscription are announced through Google Play under its rules.
-- Payment is processed by Google Play. The App receives only the purchase status, such as product ID, purchase date, state and purchase token, and stores the plan status on your device.
-- **Refunds** follow the [Google Play refund policy](https://support.google.com/googleplay/answer/2479637) and applicable law. Uninstalling the App does not cancel a subscription.
-- When Pro ends, the App returns to the Free plan. Your business data is not deleted.
-- The developer sees order reports provided by Google Play Console, such as order number, country and amount. They do not contain your business data.
-
-## 7. Data the developer may receive
-
-- **Your email**, if you contact the developer. It is used only to answer you.
-- **Order reports** from Google Play (section 6).
-- **Crash and performance reports** from Google Play, if you allow sharing diagnostic data in your Android settings. Google provides these reports, and they are not intended to contain your business data.
-
-The developer does not sell this data. It is disclosed to authorities only when required by law.
-
-## 8. Backups and sharing by your own action
-
-- **Manual backup:** *Settings > Data backup* creates a .zip file with the database, settings, photos and attachments in a location you choose. This file is **not encrypted**, so keep it somewhere safe.
-- **Android automatic backup:** if it is on, Android may save the App's database and settings (without photos) to your Google account. Google manages this, and it is not guaranteed to be complete or up to date.
-- **Sharing:** receipts, invoices, reports and WhatsApp messages are sent only when you tap the button. The receiving app's policy then applies.
-
-## 9. Security
-
-Data is stored in the App's internal storage, which other apps cannot normally read. The PIN helps limit access inside the App but does not replace your phone's screen lock. No storage method is completely secure. Protect your phone, Google account, PIN, shop password and backup files.
-
-## 10. Keeping and deleting data
-
-- Data stays on the device until you delete it in the App, use *Phone settings > Apps > BisnisKu > Storage > Clear data*, or uninstall the App.
-- Sync files stay in your Google Drive until the App cleans them up or you delete them. Turning off sync does not delete that folder.
-- You must delete backup files and data you have shared yourself.
-- Restoring a backup **replaces** the data in the App.
-
-The developer keeps no copy of your business data and therefore **cannot recover** lost or deleted data. You can ask to see, correct or delete emails you have sent to the developer through the contact in section 15.
-
-## 11. Children
-
-The App is intended for business owners and managers aged 18 and over, and is not directed at children.
-
-## 12. Your responsibilities
-
-You are responsible for:
-
-- making regular backups and keeping the backup files safe, especially before changing phones, resetting, uninstalling or updating the App;
-- checking the prices, stock, payments, taxes and other data you enter;
-- checking calculations and reports before using them for taxes, loans or important decisions. BisnisKu is a record-keeping tool, **not an accounting, tax or legal service**;
-- using the App in line with applicable law.
-
-## 13. Limits of the developer's liability
-
-To the extent permitted by applicable law:
-
-- The App is provided **as is**. The developer works to maintain its quality but does not guarantee that it is always error-free, always available, or suitable for every device, printer and business need.
-- The developer is **not liable** for loss of data, loss of profit, business interruption, cash or stock differences, calculation errors, or tax penalties or shortfalls arising from use of the App, including those caused by a broken or lost phone, missing backups, input mistakes, or forgotten PINs and passwords.
-- The developer is not liable for disruptions of third-party services such as Google Play, Google Drive, WhatsApp, Android or printers.
-- If the developer is nevertheless found liable, the total is limited to the amount you paid for BisnisKu Pro in the 12 months before the event.
-
-These terms do not reduce consumer rights that by law cannot be reduced, and do not apply to losses the developer must bear by law.
-
-## 14. Ownership and changes
-
-- The App, the BisnisKu name, logo and design belong to the developer, except for third-party components listed on the About page. You may use the App for your business, but you may not resell it, pirate it or bypass the Pro limits. The business data you enter remains yours.
-- The developer may add, change or discontinue features, the contents of the Free and Pro plans, prices for new purchases, and this page. Rights to a paid Pro period remain subject to Google Play rules and applicable law.
-- The latest version is always on this page with its effective date. Important changes about data will be announced in the App or on the Google Play page before or when they take effect.
-- These terms are governed by the laws of the Republic of Indonesia, without reducing mandatory consumer protection in your country. If the Indonesian and English versions differ, the Indonesian version applies.
-
-## 15. Contact
-
-Questions, requests or complaints can be sent to **kautsarbb11@gmail.com**.
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebijakan Privasi BisnisKu</title>
+<style>
+:root{--bg:#F2F6F5;--teks:#0E1A17;--sub:#4D5F59;--aksen:#0B8A5C;--garis:#D5E2DE;--kartu:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#070C12;--teks:#E6F1EE;--sub:#9FB2BC;--aksen:#3DF5A0;--garis:#1F2D37;--kartu:#0E161D}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--teks);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 12px}
+h2{font-size:1.2rem;margin:32px 0 8px;color:var(--aksen)}
+p,li{color:var(--teks)}
+table{width:100%;border-collapse:collapse;background:var(--kartu);border:1px solid var(--garis);border-radius:12px;overflow:hidden;font-size:.95rem;display:block;overflow-x:auto}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--garis);vertical-align:top}
+th{color:var(--sub);font-weight:600}
+a{color:var(--aksen)}
+code{font-size:.88em;background:var(--garis);padding:1px 5px;border-radius:5px;word-break:break-all}
+</style>
+</head>
+<body>
+<main>
+<p><a href="#id">Bahasa Indonesia</a> · <a href="#en">English</a></p>
+<section id="id">
+<h1>Kebijakan Privasi dan Ketentuan Penggunaan BisnisKu</h1>
+<p>Berlaku sejak: 31 Desember 2026</p>
+<p>Pengembang: <strong>Kautsar Yusuf</strong></p>
+<p>Kontak: <strong>kautsarbb11@gmail.com</strong></p>
+<p>Halaman ini menjelaskan bagaimana aplikasi <strong>BisnisKu</strong> ("Aplikasi") menangani data Anda, serta ketentuan memakai Aplikasi. BisnisKu adalah aplikasi kasir, stok, dan pembukuan untuk usaha kecil. Dengan memakai Aplikasi, Anda menyetujui ketentuan di halaman ini.</p>
+<h2>1. Ringkasan singkat</h2>
+<ul>
+<li>Data usaha Anda disimpan <strong>di HP atau tablet Anda sendiri</strong>. Pengembang tidak memiliki server dan <strong>tidak menerima, melihat, atau menjual</strong> data usaha Anda.</li>
+<li>Data usaha dikirim lewat internet hanya bila Anda menyalakan <strong>Sinkron 2 HP</strong>. Tujuannya adalah <strong>Google Drive milik Anda sendiri</strong> (bagian 4).</li>
+<li>Pembaca barcode memakai <strong>Google ML Kit</strong>, yang mengirim data teknis ke Google. Data teknis itu tidak berisi gambar kamera, isi barcode, atau data usaha Anda (bagian 5).</li>
+<li>Pembelian <strong>BisnisKu Pro</strong> diproses oleh <strong>Google Play</strong>. Pengembang tidak menerima data kartu atau rekening Anda (bagian 6).</li>
+<li>Aplikasi tidak menampilkan iklan dan tidak memakai layanan pelacakan iklan.</li>
+<li>Aplikasi bisa dipakai tanpa akun. Akun Google hanya diperlukan untuk Sinkron 2 HP dan pembelian di Google Play.</li>
+<li>Karena data ada di perangkat Anda, <strong>pencadangan data adalah tanggung jawab Anda</strong> (bagian 8 dan 12).</li>
+</ul>
+<h2>2. Data yang Anda simpan di Aplikasi</h2>
+<p>Data berikut Anda isi sendiri dan disimpan di perangkat Anda:</p>
+<table><thead><tr><th>Jenis data</th><th>Contoh</th></tr></thead><tbody>
+<tr><td>Profil usaha</td><td>Nama toko, alamat, nomor telepon, logo, catatan kaki struk</td></tr>
+<tr><td>Produk dan stok</td><td>Nama produk, kode/barcode, harga, satuan, varian, batch, tanggal kedaluwarsa, foto produk, riwayat stok, stok opname</td></tr>
+<tr><td>Pelanggan</td><td>Nama, nomor HP, alamat, catatan, batas piutang</td></tr>
+<tr><td>Supplier</td><td>Nama, nama kontak, nomor telepon, email, alamat, catatan</td></tr>
+<tr><td>Transaksi</td><td>Penjualan, pembayaran, retur, piutang, hutang, invoice, pengeluaran, buka/tutup kasir</td></tr>
+<tr><td>Lampiran</td><td>Foto atau PDF bukti pembayaran hutang dan bukti pengeluaran</td></tr>
+<tr><td>Pengaturan</td><td>Printer Bluetooth, pajak, bahasa, negara, tema, saldo awal kas, pengingat</td></tr>
+<tr><td>Keamanan</td><td>PIN dan kode pemulihan, disimpan dalam bentuk <em>hash</em> (kode acak satu arah), bukan angka aslinya</td></tr>
+<tr><td>Catatan perubahan</td><td>Riwayat aksi penting, misalnya hapus data, retur, dan tutup kasir</td></tr>
+</tbody></table>
+<p>Jika Anda menyimpan data pelanggan, supplier, atau karyawan, <strong>Anda sebagai pemilik usaha yang menentukan</strong> data apa yang dicatat dan untuk apa. Anda bertanggung jawab memiliki dasar yang sah untuk mencatatnya dan memakainya sesuai hukum yang berlaku, termasuk aturan perlindungan data pribadi.</p>
+<h2>3. Izin perangkat yang digunakan</h2>
+<table><thead><tr><th>Izin</th><th>Untuk apa</th><th>Kapan dipakai</th></tr></thead><tbody>
+<tr><td>Kamera</td><td>Memotret produk, logo, dan bukti, serta memindai barcode dan kode QR sambungan HP</td><td>Saat Anda menekan tombol kamera atau pindai. Tidak wajib</td></tr>
+<tr><td>Internet dan status jaringan</td><td>Sinkron 2 HP, dan pengiriman data teknis oleh ML Kit</td><td>Sinkron hanya setelah Anda menyalakannya</td></tr>
+<tr><td>Bluetooth / Perangkat sekitar</td><td>Terhubung ke printer struk yang sudah dipasangkan. Aplikasi tidak memakai lokasi</td><td>Saat memilih atau memakai printer</td></tr>
+<tr><td>Notifikasi</td><td>Pengingat piutang dan hutang yang jatuh tempo</td><td>Android 13 ke atas meminta persetujuan. Bisa dimatikan</td></tr>
+<tr><td>Berjalan saat perangkat menyala dan di latar belakang</td><td>Menjadwalkan ulang pengingat, dan mengirim antrean sinkron bila Sinkron 2 HP aktif</td><td>Otomatis</td></tr>
+<tr><td>Penagihan Google Play</td><td>Membeli dan memulihkan BisnisKu Pro</td><td>Saat memeriksa paket, membeli, atau memulihkan pembelian</td></tr>
+</tbody></table>
+<p>Foto dan file dipilih lewat pemilih bawaan Android, sehingga Aplikasi hanya membuka file yang Anda pilih.</p>
+<h2>4. Sinkron 2 HP (opsional, lewat Google Drive Anda)</h2>
+<p>Fitur ini <strong>mati</strong> sampai Anda menyalakannya sendiri dan masuk dengan akun Google. Jika dinyalakan:</p>
+<ul>
+<li><strong>Data yang dikirim:</strong> daftar produk (nama, kode, harga jual, harga modal, stok, batch, dan catatan produk), transaksi penjualan (barang, harga, total, cara bayar, catatan, dan <strong>nama pelanggan</strong> bila Anda isi), nama toko, nama HP, dan ID acak untuk HP dan toko.</li>
+<li><strong>Yang tidak dikirim:</strong> foto, nomor HP dan alamat pelanggan, data supplier, hutang, pengeluaran, dan PIN.</li>
+<li><strong>Tujuan:</strong> folder di <strong>Google Drive akun Anda sendiri</strong>. Pengembang tidak memiliki akses ke folder itu.</li>
+<li><strong>Izin Google Drive:</strong> Aplikasi hanya meminta izin <code>drive.file</code>, yaitu akses ke berkas yang dibuat oleh BisnisKu sendiri. Berkas Drive Anda yang lain tidak bisa dibuka Aplikasi.</li>
+<li><strong>Email akun Google</strong> yang dipakai dibaca untuk ditampilkan di layar Sinkron dan disimpan di HP Anda saja.</li>
+<li><strong>Keamanan:</strong> pengiriman memakai koneksi terenkripsi (HTTPS). Anda dapat menambah <strong>kata sandi toko</strong> agar isi berkas ikut dienkripsi. Kata sandi ini tidak dapat dipulihkan oleh pengembang.</li>
+<li><strong>Menghentikan:</strong> matikan di <em>Pengaturan &gt; Sinkron 2 HP</em>, hapus folder BisnisKu di Google Drive, dan cabut akses di <a href="https://myaccount.google.com/connections">setelan akun Google</a>.</li>
+</ul>
+<p>Data dari Google Drive hanya dipakai untuk menjalankan Sinkron 2 HP. Data itu tidak dipakai untuk iklan, tidak dijual, dan tidak diberikan ke pihak lain. Penggunaan informasi yang diterima dari Google API mengikuti <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, termasuk ketentuan Limited Use. Penyimpanan di Google Drive juga mengikuti <a href="https://policies.google.com/privacy">Kebijakan Privasi Google</a>.</p>
+<h2>5. Pemindai barcode (Google ML Kit)</h2>
+<p>Gambar kamera diproses <strong>di perangkat</strong> untuk membaca barcode. Gambar dan isi barcode tidak disimpan oleh pemindai dan tidak dikirim ke pengembang maupun Google.</p>
+<p>Google ML Kit dapat mengirim <strong>data teknis</strong> ke Google untuk diagnosis dan statistik pemakaian: informasi perangkat (misalnya merek, model, dan versi Android), informasi aplikasi (nama paket dan versi), ID per instalasi, ukuran performa, konfigurasi, jenis kejadian, dan kode kesalahan. Data ini dikirim lewat koneksi terenkripsi, dan pengembang tidak menerimanya dari Aplikasi. Penjelasan Google ada di <a href="https://developers.google.com/ml-kit/android-data-disclosure">halaman ML Kit</a>.</p>
+<h2>6. Pembelian BisnisKu Pro (Google Play)</h2>
+<p>BisnisKu bisa dipakai gratis untuk <strong>100 transaksi penjualan pertama</strong> (total selama pemakaian, bukan per hari). <strong>BisnisKu Pro</strong> membuka transaksi tanpa batas:</p>
+<ul>
+<li><strong>Bulanan:</strong> langganan yang diperpanjang otomatis setiap bulan sampai dibatalkan. Pembatalan dilakukan di <em>Google Play &gt; Pembayaran &amp; langganan &gt; Langganan</em>. Pro tetap aktif sampai akhir masa yang sudah dibayar.</li>
+<li><strong>Permanen:</strong> dibayar sekali, tanpa perpanjangan, untuk akun Google yang dipakai membeli.</li>
+</ul>
+<p>Ketentuannya:</p>
+<ul>
+<li>Harga yang berlaku adalah harga yang ditampilkan Google Play saat Anda membeli. Harga untuk pembelian berikutnya dapat berubah. Perubahan harga langganan yang sedang berjalan diberitahukan lewat Google Play sesuai aturannya.</li>
+<li>Pembayaran diproses oleh Google Play. Aplikasi hanya menerima status pembelian, misalnya ID produk, tanggal beli, status, dan token pembelian, lalu menyimpan status paket di perangkat Anda.</li>
+<li><strong>Pengembalian dana</strong> mengikuti <a href="https://support.google.com/googleplay/answer/2479637">kebijakan pengembalian dana Google Play</a> dan hukum yang berlaku. Meng-uninstal Aplikasi tidak otomatis membatalkan langganan.</li>
+<li>Bila Pro berakhir, Aplikasi kembali ke paket Gratis. Data usaha Anda tidak dihapus.</li>
+<li>Pengembang melihat laporan pesanan yang disediakan Google Play Console, misalnya nomor pesanan, negara, dan jumlah. Laporan itu tidak berisi data usaha Anda.</li>
+</ul>
+<h2>7. Data yang dapat diterima pengembang</h2>
+<ul>
+<li><strong>Email Anda</strong>, bila Anda menghubungi pengembang. Dipakai untuk menjawab Anda saja.</li>
+<li><strong>Laporan pesanan</strong> dari Google Play (bagian 6).</li>
+<li><strong>Laporan error dan performa</strong> dari Google Play, bila Anda mengizinkan berbagi data diagnostik di pengaturan Android. Laporan ini disediakan Google dan tidak dimaksudkan memuat data usaha Anda.</li>
+</ul>
+<p>Pengembang tidak menjual data tersebut. Data hanya dibuka kepada pihak berwenang bila diwajibkan hukum.</p>
+<h2>8. Cadangan dan berbagi atas tindakan Anda</h2>
+<ul>
+<li><strong>Cadangan manual:</strong> <em>Pengaturan &gt; Cadangan data</em> membuat file .zip berisi database, pengaturan, foto, dan lampiran di lokasi pilihan Anda. File ini <strong>tidak dienkripsi</strong>, jadi simpan di tempat yang aman.</li>
+<li><strong>Cadangan otomatis Android:</strong> bila aktif di HP Anda, Android dapat menyimpan database dan pengaturan Aplikasi (tanpa foto) ke akun Google Anda. Ini dikelola Google dan tidak dijamin selalu lengkap atau terbaru.</li>
+<li><strong>Berbagi:</strong> struk, invoice, laporan, dan pesan WhatsApp hanya dikirim bila Anda menekan tombolnya. Setelah itu berlaku kebijakan aplikasi penerimanya.</li>
+</ul>
+<h2>9. Keamanan</h2>
+<p>Data disimpan di ruang internal Aplikasi yang tidak dapat dibaca aplikasi lain secara normal. PIN membantu membatasi akses di dalam Aplikasi, tetapi tidak menggantikan kunci layar HP. Tidak ada cara penyimpanan yang aman sepenuhnya. Jagalah HP, akun Google, PIN, kata sandi toko, dan file cadangan Anda.</p>
+<h2>10. Menyimpan dan menghapus data</h2>
+<ul>
+<li>Data tetap ada di perangkat sampai Anda menghapusnya di Aplikasi, memakai <em>Pengaturan HP &gt; Aplikasi &gt; BisnisKu &gt; Penyimpanan &gt; Hapus data</em>, atau meng-uninstal Aplikasi.</li>
+<li>Berkas sinkron tetap ada di Google Drive Anda sampai dibersihkan Aplikasi atau Anda hapus. Mematikan sinkron tidak menghapus folder tersebut.</li>
+<li>File cadangan, serta data yang sudah Anda bagikan, harus Anda hapus sendiri.</li>
+<li>Memulihkan cadangan akan <strong>mengganti</strong> data yang ada di Aplikasi.</li>
+</ul>
+<p>Pengembang tidak menyimpan salinan data usaha Anda, sehingga <strong>tidak dapat memulihkan</strong> data yang hilang atau terhapus. Untuk email yang pernah Anda kirim ke pengembang, Anda dapat meminta melihat, memperbaiki, atau menghapusnya lewat kontak di bagian 15.</p>
+<h2>11. Anak-anak</h2>
+<p>Aplikasi ditujukan untuk pemilik dan pengelola usaha berusia 18 tahun ke atas, dan tidak ditujukan untuk anak-anak.</p>
+<h2>12. Tanggung jawab pengguna</h2>
+<p>Anda bertanggung jawab untuk:</p>
+<ul>
+<li>membuat cadangan secara rutin dan memastikan file cadangannya tersimpan aman, terutama sebelum ganti HP, reset, uninstal, atau memperbarui Aplikasi;</li>
+<li>memeriksa kebenaran harga, stok, pembayaran, pajak, dan data lain yang Anda masukkan;</li>
+<li>memeriksa hasil hitungan dan laporan sebelum dipakai untuk pajak, pinjaman, atau keputusan penting. BisnisKu adalah alat bantu pencatatan, <strong>bukan jasa akuntansi, pajak, atau hukum</strong>;</li>
+<li>memakai Aplikasi sesuai hukum yang berlaku.</li>
+</ul>
+<h2>13. Batas tanggung jawab pengembang</h2>
+<p>Sejauh diizinkan hukum yang berlaku:</p>
+<ul>
+<li>Aplikasi disediakan <strong>sebagaimana adanya</strong>. Pengembang berusaha menjaga mutu Aplikasi, tetapi tidak menjamin Aplikasi selalu bebas kesalahan, selalu tersedia, atau cocok dengan semua perangkat, printer, dan kebutuhan usaha.</li>
+<li>Pengembang <strong>tidak bertanggung jawab</strong> atas kehilangan data, kehilangan keuntungan, gangguan usaha, selisih kas atau stok, kesalahan hitungan, serta denda atau kekurangan pajak yang timbul dari pemakaian Aplikasi, termasuk akibat HP rusak atau hilang, cadangan yang tidak dibuat, salah input, atau PIN dan kata sandi yang lupa.</li>
+<li>Pengembang tidak bertanggung jawab atas gangguan layanan pihak lain, seperti Google Play, Google Drive, WhatsApp, Android, atau printer.</li>
+<li>Jika pengembang tetap dinyatakan bertanggung jawab, jumlah seluruhnya paling banyak sebesar uang yang Anda bayarkan untuk BisnisKu Pro dalam 12 bulan sebelum kejadian.</li>
+</ul>
+<p>Ketentuan ini tidak mengurangi hak konsumen yang menurut hukum tidak boleh dikurangi, dan tidak berlaku untuk kerugian yang menurut hukum wajib ditanggung pengembang.</p>
+<h2>14. Hak cipta dan perubahan</h2>
+<ul>
+<li>Aplikasi, nama BisnisKu, logo, dan tampilannya adalah milik pengembang, kecuali komponen pihak ketiga yang dicantumkan di halaman Tentang. Anda mendapat izin memakai Aplikasi untuk usaha Anda, tetapi tidak boleh menjual ulang, membajak, atau mengakali pembatasan Pro. Data usaha yang Anda masukkan tetap milik Anda.</li>
+<li>Pengembang dapat menambah, mengubah, atau menghentikan fitur, isi paket Gratis dan Pro, harga pembelian baru, serta halaman ini. Hak atas masa Pro yang sudah dibayar tetap mengikuti aturan Google Play dan hukum yang berlaku.</li>
+<li>Versi terbaru selalu ada di halaman ini beserta tanggal berlakunya. Perubahan penting tentang data akan diberitahukan di Aplikasi atau di halaman Google Play sebelum atau saat berlaku.</li>
+<li>Ketentuan ini tunduk pada hukum Republik Indonesia, tanpa mengurangi perlindungan konsumen yang wajib berlaku di negara Anda. Jika ada perbedaan antara versi Indonesia dan Inggris, versi Indonesia yang berlaku.</li>
+</ul>
+<h2>15. Hubungi kami</h2>
+<p>Pertanyaan, permintaan, atau keluhan dapat dikirim ke <strong>kautsarbb11@gmail.com</strong>.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+<h1>BisnisKu Privacy Policy and Terms of Use</h1>
+<p>Effective date: 31 December 2026</p>
+<p>Developer: <strong>Kautsar Yusuf</strong></p>
+<p>Contact: <strong>kautsarbb11@gmail.com</strong></p>
+<p>This page explains how the <strong>BisnisKu</strong> app (the "App") handles your data, and the terms for using the App. BisnisKu is a point of sale, stock and bookkeeping app for small businesses. By using the App, you agree to the terms on this page.</p>
+<h2>1. Short summary</h2>
+<ul>
+<li>Your business data is stored <strong>on your own phone or tablet</strong>. The developer runs no server and does <strong>not receive, see or sell</strong> your business data.</li>
+<li>Business data is sent over the internet only if you turn on <strong>2-phone sync</strong>. It goes to <strong>your own Google Drive</strong> (section 4).</li>
+<li>The barcode reader uses <strong>Google ML Kit</strong>, which sends technical data to Google. That data does not contain camera images, barcode contents or your business data (section 5).</li>
+<li><strong>BisnisKu Pro</strong> purchases are processed by <strong>Google Play</strong>. The developer does not receive your card or bank details (section 6).</li>
+<li>The App shows no ads and uses no ad tracking services.</li>
+<li>The App works without an account. A Google account is needed only for 2-phone sync and Google Play purchases.</li>
+<li>Because the data is on your device, <strong>backing it up is your responsibility</strong> (sections 8 and 12).</li>
+</ul>
+<h2>2. Data you store in the App</h2>
+<p>You enter the following data yourself, and it is stored on your device:</p>
+<table><thead><tr><th>Type of data</th><th>Examples</th></tr></thead><tbody>
+<tr><td>Business profile</td><td>Shop name, address, phone number, logo, receipt footer</td></tr>
+<tr><td>Products and stock</td><td>Product name, code/barcode, prices, unit, variants, batches, expiry dates, product photos, stock history, stock counts</td></tr>
+<tr><td>Customers</td><td>Name, phone number, address, notes, credit limit</td></tr>
+<tr><td>Suppliers</td><td>Name, contact name, phone number, email, address, notes</td></tr>
+<tr><td>Transactions</td><td>Sales, payments, returns, receivables, payables, invoices, expenses, cash register sessions</td></tr>
+<tr><td>Attachments</td><td>Photos or PDFs of payable payments and expenses</td></tr>
+<tr><td>Settings</td><td>Bluetooth printer, tax, language, country, theme, opening cash, reminders</td></tr>
+<tr><td>Security</td><td>PIN and recovery code, stored as a <em>hash</em> (a one-way code), not the original value</td></tr>
+<tr><td>Change history</td><td>Important actions such as deletions, returns and closing the register</td></tr>
+</tbody></table>
+<p>If you record data about customers, suppliers or employees, <strong>you as the business owner decide</strong> what is recorded and why. You are responsible for having a lawful basis to record it and for using it in line with applicable law, including personal data protection rules.</p>
+<h2>3. Device permissions</h2>
+<table><thead><tr><th>Permission</th><th>Purpose</th><th>When it is used</th></tr></thead><tbody>
+<tr><td>Camera</td><td>Taking photos of products, logos and receipts, and scanning barcodes and the phone pairing QR code</td><td>When you tap a camera or scan button. Optional</td></tr>
+<tr><td>Internet and network state</td><td>2-phone sync, and technical data sent by ML Kit</td><td>Sync runs only after you turn it on</td></tr>
+<tr><td>Bluetooth / Nearby devices</td><td>Connecting to a paired receipt printer. The App does not use your location</td><td>When you choose or use a printer</td></tr>
+<tr><td>Notifications</td><td>Reminders for receivables and payables that are due</td><td>Android 13 and later ask for consent. Can be turned off</td></tr>
+<tr><td>Run at startup and in the background</td><td>Rescheduling reminders, and sending queued sync data if 2-phone sync is on</td><td>Automatic</td></tr>
+<tr><td>Google Play billing</td><td>Buying and restoring BisnisKu Pro</td><td>When checking the plan, buying or restoring a purchase</td></tr>
+</tbody></table>
+<p>Photos and files are chosen through the Android picker, so the App opens only the files you select.</p>
+<h2>4. 2-phone sync (optional, through your Google Drive)</h2>
+<p>This feature is <strong>off</strong> until you turn it on and sign in with a Google account. When it is on:</p>
+<ul>
+<li><strong>Data sent:</strong> the product list (name, code, selling price, cost price, stock, batches and product notes), sales (items, prices, totals, payment method, notes and the <strong>customer name</strong> if you enter one), shop name, phone name, and random IDs for the phone and shop.</li>
+<li><strong>Not sent:</strong> photos, customer phone numbers and addresses, supplier data, payables, expenses and the PIN.</li>
+<li><strong>Destination:</strong> a folder in <strong>your own Google Drive</strong>. The developer has no access to that folder.</li>
+<li><strong>Google Drive permission:</strong> the App requests only <code>drive.file</code>, which gives access to files created by BisnisKu itself. The App cannot open your other Drive files.</li>
+<li><strong>The email of the Google account</strong> is read to show it on the Sync screen and is stored only on your phone.</li>
+<li><strong>Security:</strong> data is sent over an encrypted connection (HTTPS). You can add a <strong>shop password</strong> so the file contents are encrypted too. The developer cannot recover this password.</li>
+<li><strong>Stopping:</strong> turn it off in <em>Settings &gt; 2-phone sync</em>, delete the BisnisKu folder in Google Drive, and remove access in your <a href="https://myaccount.google.com/connections">Google account settings</a>.</li>
+</ul>
+<p>Data from Google Drive is used only to run 2-phone sync. It is not used for ads, not sold and not given to others. The use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Storage in Google Drive is also subject to the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>5. Barcode scanner (Google ML Kit)</h2>
+<p>Camera images are processed <strong>on the device</strong> to read barcodes. The scanner does not store the images or barcode contents, and they are not sent to the developer or to Google.</p>
+<p>Google ML Kit may send <strong>technical data</strong> to Google for diagnostics and usage statistics: device information (such as brand, model and Android version), app information (package name and version), a per-installation ID, performance metrics, configuration, event types and error codes. This data is sent over an encrypted connection, and the developer does not receive it from the App. Google explains this on its <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit page</a>.</p>
+<h2>6. BisnisKu Pro purchases (Google Play)</h2>
+<p>BisnisKu is free for your <strong>first 100 sales transactions</strong> (a lifetime total, not per day). <strong>BisnisKu Pro</strong> unlocks unlimited transactions:</p>
+<ul>
+<li><strong>Monthly:</strong> a subscription that renews automatically every month until cancelled. Cancel in <em>Google Play &gt; Payments &amp; subscriptions &gt; Subscriptions</em>. Pro stays active until the end of the paid period.</li>
+<li><strong>Lifetime:</strong> a one-time payment with no renewal, for the Google account used to buy it.</li>
+</ul>
+<p>Terms:</p>
+<ul>
+<li>The price that applies is the price shown by Google Play when you buy. Prices for later purchases may change. Price changes for an active subscription are announced through Google Play under its rules.</li>
+<li>Payment is processed by Google Play. The App receives only the purchase status, such as product ID, purchase date, state and purchase token, and stores the plan status on your device.</li>
+<li><strong>Refunds</strong> follow the <a href="https://support.google.com/googleplay/answer/2479637">Google Play refund policy</a> and applicable law. Uninstalling the App does not cancel a subscription.</li>
+<li>When Pro ends, the App returns to the Free plan. Your business data is not deleted.</li>
+<li>The developer sees order reports provided by Google Play Console, such as order number, country and amount. They do not contain your business data.</li>
+</ul>
+<h2>7. Data the developer may receive</h2>
+<ul>
+<li><strong>Your email</strong>, if you contact the developer. It is used only to answer you.</li>
+<li><strong>Order reports</strong> from Google Play (section 6).</li>
+<li><strong>Crash and performance reports</strong> from Google Play, if you allow sharing diagnostic data in your Android settings. Google provides these reports, and they are not intended to contain your business data.</li>
+</ul>
+<p>The developer does not sell this data. It is disclosed to authorities only when required by law.</p>
+<h2>8. Backups and sharing by your own action</h2>
+<ul>
+<li><strong>Manual backup:</strong> <em>Settings &gt; Data backup</em> creates a .zip file with the database, settings, photos and attachments in a location you choose. This file is <strong>not encrypted</strong>, so keep it somewhere safe.</li>
+<li><strong>Android automatic backup:</strong> if it is on, Android may save the App's database and settings (without photos) to your Google account. Google manages this, and it is not guaranteed to be complete or up to date.</li>
+<li><strong>Sharing:</strong> receipts, invoices, reports and WhatsApp messages are sent only when you tap the button. The receiving app's policy then applies.</li>
+</ul>
+<h2>9. Security</h2>
+<p>Data is stored in the App's internal storage, which other apps cannot normally read. The PIN helps limit access inside the App but does not replace your phone's screen lock. No storage method is completely secure. Protect your phone, Google account, PIN, shop password and backup files.</p>
+<h2>10. Keeping and deleting data</h2>
+<ul>
+<li>Data stays on the device until you delete it in the App, use <em>Phone settings &gt; Apps &gt; BisnisKu &gt; Storage &gt; Clear data</em>, or uninstall the App.</li>
+<li>Sync files stay in your Google Drive until the App cleans them up or you delete them. Turning off sync does not delete that folder.</li>
+<li>You must delete backup files and data you have shared yourself.</li>
+<li>Restoring a backup <strong>replaces</strong> the data in the App.</li>
+</ul>
+<p>The developer keeps no copy of your business data and therefore <strong>cannot recover</strong> lost or deleted data. You can ask to see, correct or delete emails you have sent to the developer through the contact in section 15.</p>
+<h2>11. Children</h2>
+<p>The App is intended for business owners and managers aged 18 and over, and is not directed at children.</p>
+<h2>12. Your responsibilities</h2>
+<p>You are responsible for:</p>
+<ul>
+<li>making regular backups and keeping the backup files safe, especially before changing phones, resetting, uninstalling or updating the App;</li>
+<li>checking the prices, stock, payments, taxes and other data you enter;</li>
+<li>checking calculations and reports before using them for taxes, loans or important decisions. BisnisKu is a record-keeping tool, <strong>not an accounting, tax or legal service</strong>;</li>
+<li>using the App in line with applicable law.</li>
+</ul>
+<h2>13. Limits of the developer's liability</h2>
+<p>To the extent permitted by applicable law:</p>
+<ul>
+<li>The App is provided <strong>as is</strong>. The developer works to maintain its quality but does not guarantee that it is always error-free, always available, or suitable for every device, printer and business need.</li>
+<li>The developer is <strong>not liable</strong> for loss of data, loss of profit, business interruption, cash or stock differences, calculation errors, or tax penalties or shortfalls arising from use of the App, including those caused by a broken or lost phone, missing backups, input mistakes, or forgotten PINs and passwords.</li>
+<li>The developer is not liable for disruptions of third-party services such as Google Play, Google Drive, WhatsApp, Android or printers.</li>
+<li>If the developer is nevertheless found liable, the total is limited to the amount you paid for BisnisKu Pro in the 12 months before the event.</li>
+</ul>
+<p>These terms do not reduce consumer rights that by law cannot be reduced, and do not apply to losses the developer must bear by law.</p>
+<h2>14. Ownership and changes</h2>
+<ul>
+<li>The App, the BisnisKu name, logo and design belong to the developer, except for third-party components listed on the About page. You may use the App for your business, but you may not resell it, pirate it or bypass the Pro limits. The business data you enter remains yours.</li>
+<li>The developer may add, change or discontinue features, the contents of the Free and Pro plans, prices for new purchases, and this page. Rights to a paid Pro period remain subject to Google Play rules and applicable law.</li>
+<li>The latest version is always on this page with its effective date. Important changes about data will be announced in the App or on the Google Play page before or when they take effect.</li>
+<li>These terms are governed by the laws of the Republic of Indonesia, without reducing mandatory consumer protection in your country. If the Indonesian and English versions differ, the Indonesian version applies.</li>
+</ul>
+<h2>15. Contact</h2>
+<p>Questions, requests or complaints can be sent to <strong>kautsarbb11@gmail.com</strong>.</p>
+</section>
+</main>
+</body>
+</html>
